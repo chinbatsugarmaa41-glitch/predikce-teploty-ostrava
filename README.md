@@ -35,3 +35,6 @@ Cílem projektu je predikovat hodinovou teplotu vzduchu v Ostravě pomocí metod
 ## Autor
 Semestrální projekt
 
+## Model Comparison
+
+![Comparison of models](comparison_models%20(1).png)
