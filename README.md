@@ -32,6 +32,10 @@ Cílem projektu je predikovat hodinovou teplotu vzduchu v Ostravě pomocí metod
 - Matplotlib
 - Chronos-Bolt
 
+### Použitý hardware
+
+Projekt byl vytvořen a spuštěn v prostředí Google Colab s využitím GPU akcelerátoru NVIDIA T4.
+
 ## Autor
 Semestrální projekt
 
