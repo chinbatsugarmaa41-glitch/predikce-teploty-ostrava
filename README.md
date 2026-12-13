@@ -37,7 +37,7 @@ Cílem projektu je predikovat hodinovou teplotu vzduchu v Ostravě pomocí metod
 Projekt byl vytvořen a spuštěn v prostředí Google Colab s využitím GPU akcelerátoru NVIDIA T4.
 
 ## Autor
-Semestrální projekt
+Sugarmaa Chinbat
 
 ## Model Comparison
 
